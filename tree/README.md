@@ -19,4 +19,5 @@
 * s006.prg This sample shows how to use ITEMIDS clause in a Tree Control, and how to assign an ID automatically.
 * s007.prg This sample shows how to drag an item of a Tree control to an internal window.
 * s008.prg This sample shows how to use checkboxes in a Tree control.
+* s009.prg This sample shows the colors of the selected node, with and without SELCOLOR, and with and without focus.
 * treedemo.prg How to delete, add, set and get item values
